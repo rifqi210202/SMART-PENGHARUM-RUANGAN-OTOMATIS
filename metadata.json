@@ -1,0 +1,6 @@
+{
+  "name": "AeroFresh Smart 3D Dispenser",
+  "description": "Interactive 3D digital twin, GLB exporter, volumetric mist & audio simulator, and smart mobile companion app for the AeroFresh automatic refillable air freshener.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
